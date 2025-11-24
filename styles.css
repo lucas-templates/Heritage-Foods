@@ -1,0 +1,512 @@
+/* Color Palette */
+:root {
+    --vintage-cream: #F5F5DC;
+    --heritage-brown: #3E2723;
+    --tomato: #F44336;
+    --basil: #4CAF50;
+    --cream-dark: #E8E8D8;
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: var(--vintage-cream);
+    color: var(--heritage-brown);
+    line-height: 1.6;
+}
+
+/* Top Bar */
+.top-bar {
+    background-color: var(--heritage-brown);
+    color: var(--vintage-cream);
+    padding: 0.75rem 0;
+    font-style: italic;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+}
+
+/* Header */
+.header {
+    padding: 2.5rem 0;
+    background-color: var(--vintage-cream);
+    border-bottom: 2px solid var(--cream-dark);
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    max-width: 100%;
+}
+
+.emblem {
+    font-size: 5rem;
+    color: var(--heritage-brown);
+    opacity: 0.85;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+
+.emblem:hover {
+    transform: scale(1.05);
+    opacity: 1;
+}
+
+.brand-info {
+    flex: 1;
+    border-left: 3px solid var(--tomato);
+    padding-left: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.brand-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: var(--heritage-brown);
+    margin: 0;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.brand-tagline {
+    font-size: 1.15rem;
+    color: var(--heritage-brown);
+    opacity: 0.75;
+    font-style: italic;
+    margin: 0;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+/* Navigation */
+.navbar-custom {
+    background-color: var(--heritage-brown);
+    padding: 0.75rem 0;
+}
+
+.navbar-custom .navbar-nav .nav-link {
+    color: var(--vintage-cream);
+    font-weight: 500;
+    margin: 0 1rem;
+    transition: color 0.3s ease;
+}
+
+.navbar-custom .navbar-nav .nav-link:hover {
+    color: var(--tomato);
+}
+
+.navbar-toggler {
+    border-color: var(--vintage-cream);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28245, 245, 220, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Hero Section */
+.hero {
+    padding: 4rem 0;
+    background: linear-gradient(135deg, var(--vintage-cream) 0%, var(--cream-dark) 100%);
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: var(--heritage-brown);
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.hero-text {
+    font-size: 1.2rem;
+    color: var(--heritage-brown);
+    opacity: 0.85;
+    margin-bottom: 2rem;
+    line-height: 1.8;
+}
+
+.btn-primary-custom {
+    background-color: var(--tomato);
+    color: white;
+    border: none;
+    padding: 0.75rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--heritage-brown);
+    color: var(--vintage-cream);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(62, 39, 35, 0.3);
+}
+
+.hero-image {
+    text-align: center;
+}
+
+.vintage-frame {
+    display: inline-block;
+    padding: 3rem;
+    background: linear-gradient(145deg, #ffffff, var(--cream-dark));
+    border: 8px solid var(--heritage-brown);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(62, 39, 35, 0.2);
+}
+
+.vintage-frame i {
+    font-size: 8rem;
+    color: var(--heritage-brown);
+    opacity: 0.7;
+}
+
+/* Section Styles */
+.section-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--heritage-brown);
+    margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    font-size: 1.2rem;
+    color: var(--heritage-brown);
+    opacity: 0.7;
+    margin-bottom: 3rem;
+}
+
+/* Recipe Timeline */
+.recipe-stories {
+    padding: 4rem 0;
+    background-color: var(--vintage-cream);
+}
+
+.recipe-timeline {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 0;
+}
+
+.recipe-timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(to bottom, var(--tomato), var(--basil));
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 3rem;
+    display: flex;
+    align-items: center;
+}
+
+.timeline-item:nth-child(odd) {
+    flex-direction: row;
+}
+
+.timeline-item:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 20px;
+    background-color: var(--heritage-brown);
+    border: 4px solid var(--vintage-cream);
+    border-radius: 50%;
+    z-index: 2;
+    box-shadow: 0 0 0 4px var(--tomato);
+}
+
+.timeline-content {
+    width: 45%;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(62, 39, 35, 0.15);
+    border-left: 4px solid var(--tomato);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+    border-left: none;
+    border-right: 4px solid var(--basil);
+}
+
+.timeline-content:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(62, 39, 35, 0.25);
+}
+
+.timeline-content::before {
+    content: attr(data-year);
+    position: absolute;
+    top: -2.5rem;
+    left: 0;
+    font-size: 0.9rem;
+    color: var(--tomato);
+    font-weight: bold;
+    font-style: italic;
+}
+
+.timeline-item[data-year="1920"] .timeline-content::before {
+    color: var(--basil);
+}
+
+.timeline-content h3 {
+    color: var(--heritage-brown);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.timeline-content p {
+    color: var(--heritage-brown);
+    opacity: 0.8;
+    margin-bottom: 1rem;
+}
+
+.recipe-details {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.badge {
+    padding: 0.5rem 1rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border-radius: 20px;
+}
+
+.bg-tomato {
+    background-color: var(--tomato);
+    color: white;
+}
+
+.bg-basil {
+    background-color: var(--basil);
+    color: white;
+}
+
+/* Ingredient Stories */
+.ingredient-stories {
+    padding: 4rem 0;
+    background: linear-gradient(135deg, var(--cream-dark) 0%, var(--vintage-cream) 100%);
+}
+
+.ingredient-card {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(62, 39, 35, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.ingredient-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(62, 39, 35, 0.2);
+}
+
+.ingredient-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+}
+
+.ingredient-icon.tomato {
+    background-color: var(--tomato);
+    color: white;
+}
+
+.ingredient-icon.basil {
+    background-color: var(--basil);
+    color: white;
+}
+
+.ingredient-card h4 {
+    color: var(--heritage-brown);
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.ingredient-card p {
+    color: var(--heritage-brown);
+    opacity: 0.8;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+}
+
+.btn-story {
+    background-color: var(--heritage-brown);
+    color: var(--vintage-cream);
+    border: none;
+    padding: 0.5rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.btn-story:hover {
+    background-color: var(--tomato);
+    transform: scale(1.05);
+}
+
+.story-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease, padding 0.5s ease;
+    padding: 0;
+    margin-top: 1rem;
+}
+
+.story-content.active {
+    max-height: 200px;
+    padding: 1rem;
+    background-color: var(--vintage-cream);
+    border-radius: 5px;
+    border-left: 3px solid var(--tomato);
+}
+
+.story-content p {
+    margin: 0;
+    font-style: italic;
+    color: var(--heritage-brown);
+    opacity: 0.9;
+}
+
+/* About Section */
+.about-section {
+    padding: 4rem 0;
+    background-color: var(--vintage-cream);
+}
+
+.about-text {
+    font-size: 1.1rem;
+    color: var(--heritage-brown);
+    opacity: 0.85;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--heritage-brown);
+    color: var(--vintage-cream);
+    padding: 1.5rem 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.footer-link {
+    color: var(--tomato);
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    padding: 0.2rem 0.5rem;
+    border-radius: 3px;
+    background-color: rgba(244, 67, 54, 0.1);
+}
+
+.footer-link:hover {
+    color: var(--vintage-cream);
+    background-color: var(--tomato);
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .emblem {
+        font-size: 4rem;
+    }
+
+    .brand-info {
+        border-left: none;
+        border-top: 3px solid var(--tomato);
+        padding-left: 0;
+        padding-top: 1.5rem;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+
+    .brand-title {
+        font-size: 2.5rem;
+        white-space: normal;
+    }
+
+    .brand-tagline {
+        font-size: 1rem;
+        white-space: normal;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .recipe-timeline::before {
+        left: 20px;
+    }
+
+    .timeline-item {
+        flex-direction: row !important;
+        padding-left: 3rem;
+    }
+
+    .timeline-marker {
+        left: 20px;
+    }
+
+    .timeline-content {
+        width: 100%;
+        border-left: 4px solid var(--tomato) !important;
+        border-right: none !important;
+    }
+
+    .timeline-content::before {
+        position: static;
+        display: block;
+        margin-bottom: 0.5rem;
+    }
+}
+
